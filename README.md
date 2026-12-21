@@ -22,7 +22,7 @@ Denpasar, Bali, Indonesia
 
 ---
 
-### Featured Projects & Research
+### Featured Projects
 
 | Project | Contribution | Stack |
 | :--- | :--- | :--- |
@@ -30,7 +30,6 @@ Denpasar, Bali, Indonesia
 | **BaliBabysitly** *(Seline Group)* | Solely built and manually deployed a babysitting booking platform to production via Domainesia cPanel & SSH. | `Laravel` `MySQL` `Blade` `Tailwind CSS` `JS` |
 | **VillaBuddy** *(Seline Group)* | Maintained production site & Magazine section, resolved bugs, and improved performance & technical SEO. | `Maintenance` `Debugging` `Technical SEO` |
 | **[SIPIRANG FMIPA](https://github.com/Niel-1/Sistem-Peminjaman-Ruangan-FMIPA-SIPIRANG-)** | Contributed to a web-based room reservation system for FMIPA Udayana University. | `Laravel` `Blade` `MySQL` |
-| **SNATIA 2026 Paper** *(JNATIA)* | Authored a performance comparison paper on ML-KEM (Post-Quantum) vs ECC for file security. | `ML-KEM` `ECC` `Benchmarking` |
 
 ---
 
