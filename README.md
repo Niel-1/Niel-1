@@ -16,21 +16,21 @@ Denpasar, Bali, Indonesia
 
 ### About Me
 
-- Informatics Undergraduate Student at **Udayana University** (GPA **3.88/4.00**) focused on building responsive web applications and reliable production systems.
-- Experienced in building and deploying production web platforms with **Laravel, Blade, Tailwind CSS, JavaScript, and MySQL**, including real-time WebSocket workflows and technical SEO optimization.
-- Actively building foundations in **Linux, SSH, networking, and virtualization** through manual cPanel hosting deployments and Oracle VirtualBox security lab practice.
-- Former **Web Developer Intern at Seline Group**, where I solely built and deployed **BaliBabysitly** to production and maintained **VillaBuddy**.
+- Informatics Undergraduate Student at **Udayana University**, focused on web development and reliable production systems.
+- Experienced with **Laravel, Tailwind CSS, JavaScript, and MySQL**, covering real-time WebSocket workflows, technical SEO, and production deployments.
+- Building foundations in **Linux, SSH, networking, and virtualization** through manual cPanel deployments and VirtualBox lab practice.
 
 ---
 
 ### Featured Projects & Research
 
-| Project | Description | Tech & Highlights |
+| Project | Contribution | Stack |
 | :--- | :--- | :--- |
-| **[AntreIn](https://github.com/Niel-1/Antrein-Project)** | Real-time digital queue platform for UMKM unifying online and walk-in queues without app installation. Runs across separate processes (web server, WebSocket server, queue worker, scheduler) with database locking and 74 automated feature tests. | `Laravel 13` `PHP 8.4` `MySQL` `Laravel Reverb` `Web Push (VAPID)` `Tailwind CSS` `Vite` |
-| **BaliBabysitly** *(Production - Seline Group)* | Babysitting service booking platform solely built and manually deployed from planning to production on Domainesia cPanel hosting via SSH (PuTTY). | `Laravel` `PHP` `MySQL` `Blade` `Tailwind CSS` `JavaScript` `cPanel / SSH` |
-| **[SIPIRANG FMIPA](https://github.com/Niel-1/Sistem-Peminjaman-Ruangan-FMIPA-SIPIRANG-)** | Web-based room reservation system for the Faculty of Mathematics and Natural Sciences (FMIPA), Udayana University. | `Laravel` `Blade` `PHP` `MySQL` |
-| **SNATIA 2026 Research Paper** *(JNATIA)* | *"Analisis Perbandingan Kinerja ML-KEM (Post-Quantum) dan ECC sebagai Mekanisme Key Establishment untuk Pengamanan File"* - technical research & performance comparison. | `Post-Quantum Cryptography` `ML-KEM` `ECC` `Performance Benchmarking` |
+| **[AntreIn](https://github.com/Niel-1/Antrein-Project)** | Full-stack contributor on a real-time UMKM queue platform (WebSocket live tracking, multi-process runtime, DB locking, 74 feature tests). | `Laravel 13` `MySQL` `Reverb` `Tailwind CSS` `Vite` |
+| **BaliBabysitly** *(Seline Group)* | Solely built and manually deployed a babysitting booking platform to production via Domainesia cPanel & SSH. | `Laravel` `MySQL` `Blade` `Tailwind CSS` `JS` |
+| **VillaBuddy** *(Seline Group)* | Maintained production site & Magazine section, resolved bugs, and improved performance & technical SEO. | `Maintenance` `Debugging` `Technical SEO` |
+| **[SIPIRANG FMIPA](https://github.com/Niel-1/Sistem-Peminjaman-Ruangan-FMIPA-SIPIRANG-)** | Contributed to a web-based room reservation system for FMIPA Udayana University. | `Laravel` `Blade` `MySQL` |
+| **SNATIA 2026 Paper** *(JNATIA)* | Authored a performance comparison paper on ML-KEM (Post-Quantum) vs ECC for file security. | `ML-KEM` `ECC` `Benchmarking` |
 
 ---
 
