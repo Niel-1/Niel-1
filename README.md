@@ -1,14 +1,14 @@
 # Hi, I'm Nathanael Adrian Wattimena
 
-**Informatics Student at Udayana University** · Denpasar, Bali, Indonesia
+**Informatics Student at Udayana University** · Denpasar, Bali
 
-I build and maintain production web applications with **Laravel, PHP, Tailwind CSS, JavaScript, and MySQL**, covering responsive user interfaces, real-time features, technical SEO, performance optimization, and deployment. Alongside web development, I'm building my foundation in **Linux, SSH, and web infrastructure**.
+Currently learning and building web applications, with a growing interest in web infrastructure and deployment.
 
-### Focus & Stack
+### Stack & Tools
 
-- **Web Development:** Laravel, PHP, JavaScript, Tailwind CSS, Alpine.js, Blade, Vite, MySQL
-- **Operations & Tools:** cPanel Deployment, Technical SEO, Git, Linux (Basic), SSH, Figma
+- **Web:** Laravel, PHP, JavaScript, Tailwind CSS, MySQL
+- **Tools:** Git, Linux, cPanel
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/nathadrianw) · [Email](mailto:nathanael.adrianw@gmail.com) · [Instagram](https://www.instagram.com/nathanaeladrianw)
+[LinkedIn](https://www.linkedin.com/in/nathadrianw) · [Email](mailto:nathanael.adrianw@gmail.com)
