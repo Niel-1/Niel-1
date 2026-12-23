@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 180" width="840" height="180" shape-rendering="crispEdges" role="img" aria-label="doxie the pixel Dachshund (happy)">
+  <defs>
+    <linearGradient id="sky-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8f3fc"/>
+      <stop offset="100%" stop-color="#f7fbff"/>
+    </linearGradient>
+    <clipPath id="frame-light">
+      <rect x="0.5" y="0.5" width="839" height="179" rx="10"/>
+    </clipPath>
+    <style>
+      @keyframes tailWag { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(16deg); } }
+      @keyframes earBob { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(7deg); } }
+      @keyframes earFlop { 0%, 100% { transform: rotate(-16deg); } 50% { transform: rotate(8deg); } }
+      @keyframes gentleWalk { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(26px); } }
+      @keyframes zoomPatrol { 0%, 100% { transform: translateX(-20px); } 50% { transform: translateX(130px); } }
+      @keyframes legStepA { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2px); } }
+      @keyframes legStepB { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(0px); } }
+      @keyframes heartFloat { 0%, 100% { transform: translateY(0px); opacity: 0.95; } 50% { transform: translateY(-6px); opacity: 0.55; } }
+      @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes ballBounce { 0%, 100% { transform: translate(612px, 120px); } 50% { transform: translate(620px, 112px); } }
+      @keyframes ballFast { 0%, 100% { transform: translate(604px, 120px); } 50% { transform: translate(644px, 108px); } }
+      @keyframes flameFlicker { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.86); } }
+      @keyframes breathe { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.95); } }
+      @keyframes zzz { 0% { opacity: 0; transform: translateY(4px); } 50% { opacity: 0.9; } 100% { opacity: 0; transform: translateY(-10px); } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.2; } }
+      @keyframes cloudDrift { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(18px); } }
+      @keyframes dustPuff { 0%, 100% { opacity: 0.65; transform: translateX(0px); } 50% { opacity: 0.15; transform: translateX(-8px); } }
+
+      .tail-wag { transform-origin: 0px 0px; animation: tailWag 0.65s ease-in-out infinite; }
+      .tail-fast { transform-origin: 0px 0px; animation: tailWag 0.24s ease-in-out infinite; }
+      .ear-bob { transform-origin: 0px 0px; animation: earBob 1.8s ease-in-out infinite; }
+      .ear-flop { transform-origin: 0px 0px; animation: earFlop 0.35s ease-in-out infinite; }
+      .gentle-walk { animation: gentleWalk 5.5s ease-in-out infinite; }
+      .zoom-patrol { animation: zoomPatrol 2.4s ease-in-out infinite; }
+      .leg-step-a { animation: legStepA 0.55s steps(2) infinite; }
+      .leg-step-b { animation: legStepB 0.55s steps(2) infinite; }
+      .leg-run-a { animation: legStepA 0.22s steps(2) infinite; }
+      .leg-run-b { animation: legStepB 0.22s steps(2) infinite; }
+      .heart-float { animation: heartFloat 2.2s ease-in-out infinite; }
+      .float-slow { animation: floatSlow 2.4s ease-in-out infinite; }
+      .ball-bounce { animation: ballBounce 2.2s ease-in-out infinite; }
+      .ball-fast { animation: ballFast 0.95s ease-in-out infinite; }
+      .flame-flicker { transform-origin: 12px 14px; animation: flameFlicker 0.5s ease-in-out infinite; }
+      .breathe { transform-origin: 30px 36px; animation: breathe 3s ease-in-out infinite; }
+      .zzz-1 { animation: zzz 2.8s ease-in-out infinite; }
+      .zzz-2 { animation: zzz 2.8s ease-in-out 1.1s infinite; }
+      .twinkle-1 { animation: twinkle 3.1s ease-in-out infinite; }
+      .twinkle-2 { animation: twinkle 4.2s ease-in-out 1.4s infinite; }
+      .cloud-drift { animation: cloudDrift 14s ease-in-out infinite; }
+      .dust-puff { animation: dustPuff 0.45s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame-light)">
+    <!-- Sky -->
+    <rect x="0" y="0" width="840" height="132" fill="url(#sky-light)"/>
+    <rect x="744" y="22" width="20" height="20" fill="#f6c453" opacity="0.9"/><rect x="740" y="26" width="28" height="12" fill="#f6c453" opacity="0.9"/>
+    
+        <g class="cloud-drift" opacity="0.7">
+          <rect x="210" y="26" width="44" height="10" fill="#ffffff"/>
+          <rect x="220" y="20" width="24" height="6" fill="#ffffff"/>
+          <rect x="520" y="34" width="52" height="10" fill="#ffffff"/>
+          <rect x="532" y="28" width="28" height="6" fill="#ffffff"/>
+        </g>
+
+    <!-- Ground lawn -->
+    <rect x="0" y="130" width="840" height="22" fill="#d8eedb"/>
+    <rect x="0" y="130" width="840" height="4" fill="#9cd4a4"/>
+    <rect x="196" y="138" width="8" height="4" fill="#79bd84"/>
+    <rect x="312" y="142" width="12" height="4" fill="#79bd84"/>
+    <rect x="488" y="138" width="8" height="4" fill="#79bd84"/>
+    <rect x="640" y="142" width="10" height="4" fill="#79bd84"/>
+
+    <!-- Cozy wooden Doghouse (left) -->
+    <g transform="translate(56, 68)">
+      <rect x="8" y="22" width="76" height="40" fill="#c49468"/>
+      <rect x="72" y="22" width="12" height="40" fill="#a8794e"/>
+      <!-- Sloped pixel roof -->
+      <rect x="0" y="18" width="92" height="8" fill="#b85644"/>
+      <rect x="8" y="10" width="76" height="8" fill="#b85644"/>
+      <rect x="18" y="2" width="56" height="8" fill="#b85644"/>
+      <!-- Archway doorway -->
+      <rect x="30" y="34" width="28" height="28" fill="#3b2c26"/>
+      <rect x="34" y="30" width="20" height="4" fill="#3b2c26"/>
+      <!-- Tiny bone plaque above door -->
+      <rect x="36" y="22" width="16" height="4" fill="#f2c94c" opacity="0.85"/>
+    </g>
+
+    
+        <g transform="translate(238, 114)">
+          <rect x="2" y="14" width="20" height="4" fill="#6b4423"/>
+          <rect x="6" y="12" width="12" height="4" fill="#8c5a2b"/>
+          <g class="flame-flicker">
+            <rect x="6" y="4" width="12" height="8" fill="#f97316"/>
+            <rect x="8" y="0" width="8" height="6" fill="#facc15"/>
+            <rect x="10" y="6" width="4" height="6" fill="#fef08a"/>
+          </g>
+        </g>
+
+    <!-- Pixel Dachshund -->
+    <g class="gentle-walk"><g transform="translate(340, 92)"><g transform="translate(12, 20)">
+  <g class="tail-wag">
+<rect x="-12" y="-8" width="4" height="4" fill="#9B4E26"/>
+<rect x="-8" y="-4" width="8" height="4" fill="#C86D3B"/>
+<rect x="-4" y="0" width="8" height="4" fill="#C86D3B"/>
+  </g>
+</g>
+<g class="leg-step-b">
+<rect x="20" y="32" width="8" height="8" fill="#9B4E26"/>
+<rect x="24" y="36" width="8" height="4" fill="#DE8856"/>
+</g>
+<g class="leg-step-a">
+<rect x="12" y="32" width="8" height="8" fill="#C86D3B"/>
+<rect x="16" y="36" width="8" height="4" fill="#DE8856"/>
+</g>
+<g class="leg-step-a">
+<rect x="56" y="32" width="8" height="8" fill="#9B4E26"/>
+<rect x="60" y="36" width="8" height="4" fill="#DE8856"/>
+</g>
+<g class="leg-step-b">
+<rect x="48" y="32" width="8" height="8" fill="#C86D3B"/>
+<rect x="52" y="36" width="8" height="4" fill="#DE8856"/>
+</g>
+<rect x="12" y="16" width="48" height="16" fill="#C86D3B"/>
+<rect x="16" y="16" width="40" height="4" fill="#DE8856"/>
+<rect x="16" y="28" width="40" height="4" fill="#9B4E26"/>
+<rect x="52" y="20" width="12" height="12" fill="#DE8856"/>
+<rect x="56" y="16" width="8" height="8" fill="#C86D3B"/>
+<rect x="56" y="12" width="8" height="12" fill="#D14949"/>
+<rect x="64" y="20" width="4" height="4" fill="#F2C94C"/>
+<rect x="60" y="0" width="16" height="16" fill="#C86D3B"/>
+<rect x="64" y="0" width="8" height="4" fill="#DE8856"/>
+<rect x="76" y="8" width="12" height="8" fill="#DE8856"/>
+<rect x="76" y="8" width="12" height="4" fill="#C86D3B"/>
+<rect x="88" y="8" width="4" height="4" fill="#1C1917"/>
+<rect x="72" y="4" width="4" height="4" fill="#111114"/>
+<rect x="72" y="4" width="2" height="2" fill="#FFFFFF"/>
+<g transform="translate(64, 4)">
+  <g class="ear-bob">
+<rect x="-4" y="0" width="8" height="16" fill="#7D3A19"/>
+<rect x="0" y="16" width="4" height="4" fill="#7D3A19"/>
+  </g>
+</g>
+<g class="heart-float" transform="translate(68, -12)">
+<rect x="0" y="2" width="4" height="4" fill="#ef6b73"/>
+<rect x="6" y="2" width="4" height="4" fill="#ef6b73"/>
+<rect x="2" y="4" width="6" height="4" fill="#ef6b73"/>
+<rect x="4" y="8" width="2" height="2" fill="#ef6b73"/>
+</g></g></g>
+
+    
+        <g class="ball-bounce" transform="translate(612, 120)">
+          <rect x="2" y="0" width="8" height="12" fill="#b7e34a"/>
+          <rect x="0" y="2" width="12" height="8" fill="#b7e34a"/>
+          <rect x="4" y="2" width="4" height="2" fill="#ffffff" opacity="0.75"/>
+        </g>
+
+    <!-- Kibble Bowl (right) -->
+    <g>
+      
+        <rect x="686" y="118" width="20" height="4" fill="#8c5228"/>
+        <rect x="690" y="114" width="12" height="4" fill="#8c5228"/>
+      <rect x="680" y="122" width="32" height="10" fill="#8c959f"/>
+      <rect x="684" y="122" width="24" height="3" fill="#afb8c1"/>
+    </g>
+
+    <!-- Quiet Status Footer Strip -->
+    <rect x="0" y="152" width="840" height="28" fill="#ffffff"/>
+    <line x1="0" y1="152" x2="840" y2="152" stroke="#d0d7de" stroke-width="1"/>
+    <text x="18" y="170" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" shape-rendering="auto">doxie is happy · streak 3d · last push Niel-1</text>
+    <text x="822" y="170" text-anchor="end" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" shape-rendering="auto">length 46cm · bali 16:00</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="179" rx="10" fill="none" stroke="#d0d7de" stroke-width="1"/>
+</svg>
