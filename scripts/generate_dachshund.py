@@ -329,20 +329,20 @@ def build_dachshund_standing(coat: dict[str, str], extra_len: int, mood: str) ->
 
     # Mood micro-accessories
     if mood == "happy":
-        parts.append(f'<g class="heart-float" transform="translate({(hx + 2) * u}, {-12})">')
+        parts.append(f'<g transform="translate({(hx + 2) * u}, {-12})"><g class="heart-float">')
         parts.append('<rect x="0" y="2" width="4" height="4" fill="#ef6b73"/>')
         parts.append('<rect x="6" y="2" width="4" height="4" fill="#ef6b73"/>')
         parts.append('<rect x="2" y="4" width="6" height="4" fill="#ef6b73"/>')
         parts.append('<rect x="4" y="8" width="2" height="2" fill="#ef6b73"/>')
-        parts.append("</g>")
+        parts.append("</g></g>")
     elif mood == "hungry":
         # Tiny pixel bone thought bubble above head
-        parts.append(f'<g class="float-slow" transform="translate({(hx + 2) * u}, {-22})">')
+        parts.append(f'<g transform="translate({(hx + 2) * u}, {-22})"><g class="float-slow">')
         parts.append('<rect x="0" y="0" width="24" height="14" rx="3" fill="#e6edf3" opacity="0.92"/>')
         parts.append('<rect x="5" y="4" width="3" height="6" fill="#8b949e"/>')
         parts.append('<rect x="16" y="4" width="3" height="6" fill="#8b949e"/>')
         parts.append('<rect x="7" y="6" width="10" height="2" fill="#8b949e"/>')
-        parts.append("</g>")
+        parts.append("</g></g>")
     elif mood == "zoomies":
         # Speed dust puffs behind back paws
         parts.append('<g class="dust-puff">')

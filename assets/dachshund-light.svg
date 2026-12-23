@@ -144,12 +144,12 @@
 <rect x="0" y="16" width="4" height="4" fill="#7D3A19"/>
   </g>
 </g>
-<g class="heart-float" transform="translate(68, -12)">
+<g transform="translate(68, -12)"><g class="heart-float">
 <rect x="0" y="2" width="4" height="4" fill="#ef6b73"/>
 <rect x="6" y="2" width="4" height="4" fill="#ef6b73"/>
 <rect x="2" y="4" width="6" height="4" fill="#ef6b73"/>
 <rect x="4" y="8" width="2" height="2" fill="#ef6b73"/>
-</g></g></g>
+</g></g></g></g>
 
     
         <g class="ball-bounce" transform="translate(612, 120)">
