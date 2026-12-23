@@ -246,6 +246,16 @@ def resolve_sky_period(local_hour: int) -> str:
     return "night"
 
 
+def resolve_time_label(local_hour: int) -> str:
+    if 5 <= local_hour < 12:
+        return "morning"
+    if 12 <= local_hour < 17:
+        return "afternoon"
+    if 17 <= local_hour < 19:
+        return "sunset"
+    return "night"
+
+
 def px(x: int, y: int, w: int, h: int, fill: str, u: int = 4, extra: str = "") -> str:
     return f'<rect x="{x * u}" y="{y * u}" width="{w * u}" height="{h * u}" fill="{fill}"{extra}/>'
 
@@ -494,8 +504,9 @@ def render_svg(
     repo_part = f" · last push {last_repo}" if last_repo else ""
     streak_part = f" · streak {streak_days}d" if streak_days > 0 else ""
     length_cm = 42 + extra_len * 4
+    time_label = resolve_time_label(local_hour)
     status_left = f"{dog_name} is {mood}{streak_part}{repo_part}"
-    status_right = f"length {length_cm}cm · {tz_label} {local_hour:02d}:00"
+    status_right = f"length {length_cm}cm · {tz_label} {time_label}"
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 180" width="840" height="180" shape-rendering="crispEdges" role="img" aria-label="{dog_name} the pixel Dachshund ({mood})">
   <defs>

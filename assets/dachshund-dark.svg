@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 180" width="840" height="180" shape-rendering="crispEdges" role="img" aria-label="doxie the pixel Dachshund (happy)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 180" width="840" height="180" shape-rendering="crispEdges" role="img" aria-label="doxie the pixel Dachshund (zoomies)">
   <defs>
     <linearGradient id="sky-dark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#121d2d"/>
-      <stop offset="100%" stop-color="#1c2d42"/>
+      <stop offset="0%" stop-color="#211728"/>
+      <stop offset="100%" stop-color="#613338"/>
     </linearGradient>
     <clipPath id="frame-dark">
       <rect x="0.5" y="0.5" width="839" height="179" rx="10"/>
@@ -57,7 +57,7 @@
   <g clip-path="url(#frame-dark)">
     <!-- Sky -->
     <rect x="0" y="0" width="840" height="132" fill="url(#sky-dark)"/>
-    <rect x="744" y="22" width="20" height="20" fill="#f6c453" opacity="0.9"/><rect x="740" y="26" width="28" height="12" fill="#f6c453" opacity="0.9"/>
+    <rect x="736" y="54" width="24" height="24" fill="#e76f51" opacity="0.85"/><rect x="732" y="58" width="32" height="16" fill="#e76f51" opacity="0.85"/>
     
         <g class="cloud-drift" opacity="0.7">
           <rect x="210" y="26" width="44" height="10" fill="#2c3b4f"/>
@@ -101,26 +101,26 @@
         </g>
 
     <!-- Pixel Dachshund -->
-    <g class="gentle-walk"><g transform="translate(340, 92)"><g transform="translate(12, 20)">
-  <g class="tail-wag">
+    <g class="zoom-patrol"><g transform="translate(260, 92)"><g transform="translate(12, 20)">
+  <g class="tail-fast">
 <rect x="-12" y="-8" width="4" height="4" fill="#9B4E26"/>
 <rect x="-8" y="-4" width="8" height="4" fill="#C86D3B"/>
 <rect x="-4" y="0" width="8" height="4" fill="#C86D3B"/>
   </g>
 </g>
-<g class="leg-step-b">
+<g class="leg-run-b">
 <rect x="20" y="32" width="8" height="8" fill="#9B4E26"/>
 <rect x="24" y="36" width="8" height="4" fill="#DE8856"/>
 </g>
-<g class="leg-step-a">
+<g class="leg-run-a">
 <rect x="12" y="32" width="8" height="8" fill="#C86D3B"/>
 <rect x="16" y="36" width="8" height="4" fill="#DE8856"/>
 </g>
-<g class="leg-step-a">
+<g class="leg-run-a">
 <rect x="56" y="32" width="8" height="8" fill="#9B4E26"/>
 <rect x="60" y="36" width="8" height="4" fill="#DE8856"/>
 </g>
-<g class="leg-step-b">
+<g class="leg-run-b">
 <rect x="48" y="32" width="8" height="8" fill="#C86D3B"/>
 <rect x="52" y="36" width="8" height="4" fill="#DE8856"/>
 </g>
@@ -139,20 +139,18 @@
 <rect x="72" y="4" width="4" height="4" fill="#111114"/>
 <rect x="72" y="4" width="2" height="2" fill="#FFFFFF"/>
 <g transform="translate(64, 4)">
-  <g class="ear-bob">
+  <g class="ear-flop">
 <rect x="-4" y="0" width="8" height="16" fill="#7D3A19"/>
 <rect x="0" y="16" width="4" height="4" fill="#7D3A19"/>
   </g>
 </g>
-<g transform="translate(68, -12)"><g class="heart-float">
-<rect x="0" y="2" width="4" height="4" fill="#ef6b73"/>
-<rect x="6" y="2" width="4" height="4" fill="#ef6b73"/>
-<rect x="2" y="4" width="6" height="4" fill="#ef6b73"/>
-<rect x="4" y="8" width="2" height="2" fill="#ef6b73"/>
-</g></g></g></g>
+<g class="dust-puff">
+<rect x="-4" y="32" width="8" height="4" fill="#8b949e" opacity="0.55"/>
+<rect x="-16" y="28" width="8" height="4" fill="#8b949e" opacity="0.35"/>
+</g></g></g>
 
     
-        <g class="ball-bounce" transform="translate(612, 120)">
+        <g class="ball-fast" transform="translate(612, 120)">
           <rect x="2" y="0" width="8" height="12" fill="#b7e34a"/>
           <rect x="0" y="2" width="12" height="8" fill="#b7e34a"/>
           <rect x="4" y="2" width="4" height="2" fill="#ffffff" opacity="0.75"/>
@@ -170,8 +168,8 @@
     <!-- Quiet Status Footer Strip -->
     <rect x="0" y="152" width="840" height="28" fill="#0d1117"/>
     <line x1="0" y1="152" x2="840" y2="152" stroke="#30363d" stroke-width="1"/>
-    <text x="18" y="170" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" shape-rendering="auto">doxie is happy · streak 3d · last push Niel-1</text>
-    <text x="822" y="170" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" shape-rendering="auto">length 46cm · bali 16:00</text>
+    <text x="18" y="170" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" shape-rendering="auto">doxie is zoomies · streak 3d · last push Niel-1</text>
+    <text x="822" y="170" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" shape-rendering="auto">length 46cm · bali sunset</text>
   </g>
 
   <rect x="0.5" y="0.5" width="839" height="179" rx="10" fill="none" stroke="#30363d" stroke-width="1"/>
