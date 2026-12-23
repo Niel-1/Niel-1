@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 180" width="840" height="180" shape-rendering="crispEdges" role="img" aria-label="doxie the pixel Dachshund (zoomies)">
   <defs>
     <linearGradient id="sky-dark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#211728"/>
-      <stop offset="100%" stop-color="#613338"/>
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131926"/>
     </linearGradient>
     <clipPath id="frame-dark">
       <rect x="0.5" y="0.5" width="839" height="179" rx="10"/>
@@ -57,14 +57,8 @@
   <g clip-path="url(#frame-dark)">
     <!-- Sky -->
     <rect x="0" y="0" width="840" height="132" fill="url(#sky-dark)"/>
-    <rect x="736" y="54" width="24" height="24" fill="#e76f51" opacity="0.85"/><rect x="732" y="58" width="32" height="16" fill="#e76f51" opacity="0.85"/>
+    <rect x="748" y="22" width="16" height="16" fill="#e6edf3" opacity="0.85"/><rect x="754" y="22" width="10" height="10" fill="#0d1117"/><rect x="140" y="24" width="3" height="3" fill="#e6edf3" class="twinkle-1"/><rect x="260" y="38" width="3" height="3" fill="#e6edf3" class="twinkle-2"/><rect x="450" y="20" width="3" height="3" fill="#e6edf3" class="twinkle-1"/><rect x="610" y="34" width="3" height="3" fill="#e6edf3" class="twinkle-2"/><rect x="700" y="18" width="3" height="3" fill="#e6edf3" class="twinkle-1"/>
     
-        <g class="cloud-drift" opacity="0.7">
-          <rect x="210" y="26" width="44" height="10" fill="#2c3b4f"/>
-          <rect x="220" y="20" width="24" height="6" fill="#2c3b4f"/>
-          <rect x="520" y="34" width="52" height="10" fill="#2c3b4f"/>
-          <rect x="532" y="28" width="28" height="6" fill="#2c3b4f"/>
-        </g>
 
     <!-- Ground lawn -->
     <rect x="0" y="130" width="840" height="22" fill="#16241a"/>
@@ -169,7 +163,7 @@
     <rect x="0" y="152" width="840" height="28" fill="#0d1117"/>
     <line x1="0" y1="152" x2="840" y2="152" stroke="#30363d" stroke-width="1"/>
     <text x="18" y="170" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" shape-rendering="auto">doxie is zoomies · streak 3d · last push Niel-1</text>
-    <text x="822" y="170" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" shape-rendering="auto">length 46cm · bali sunset</text>
+    <text x="822" y="170" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" shape-rendering="auto">length 46cm · bali night</text>
   </g>
 
   <rect x="0.5" y="0.5" width="839" height="179" rx="10" fill="none" stroke="#30363d" stroke-width="1"/>
